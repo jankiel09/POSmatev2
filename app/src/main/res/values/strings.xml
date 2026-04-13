@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">POSmatev2</string>
+    <string name="log_out">Log out</string>
+    <string name="time">Time</string>
+    <string name="sales">Sales</string>
+    <string name="orders">Orders</string>
+    <string name="inventory">Inventory</string>
+    <string name="employees">Employees</string>
+    <string name="audit">Audit</string>
+    <string name="settings">Settings</string>
+</resources>
